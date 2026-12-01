@@ -9,7 +9,7 @@ Um mod desenvolvido para **Minecraft 26.3** utilizando o **Fabric Loader 0.20.1*
 Antes de instalar o mod, certifique-se de ter:
 * **Minecraft:** Versão `26.3`
 * **Mod Loader:** [Fabric Loader](https://fabricmc.net) `0.20.1` ou superior
-* **Dependências:** [Fabric API](https://modrinth.com) *(remova esta linha caso o mod não precise da API)*
+* **Dependências:** [Fabric API](https://modrinth.com)
 
 ---
 
